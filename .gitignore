@@ -1,0 +1,27 @@
+# ---- Android / Gradle ----
+*.iml
+.gradle
+/local.properties
+local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/deploymentTargetDropDown.xml
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+
+# ---- Arduino build artifacts ----
+/firmware/**/build/
+*.hex
+*.bin
+*.elf
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
