@@ -1,5 +1,8 @@
 # VibroNav
 
+Learn more about this project at: 🚀🌐www.kylesaiki.com 🌐🚀
+
+
 **Haptic turn-by-turn navigation.** VibroNav reads Google Maps' turn-by-turn
 directions on your phone and relays each turn to a wrist wearable as a vibration —
 left wrist buzzes for a left turn, right wrist for a right turn — so you can
